@@ -12,7 +12,6 @@
 * https://www.youtube.com/watch?v=bRnm8f6Wavk
 
 # 工具信息
-* 定义产品功能            参考守护天使功能定义列表 包括   用户故事
 * 学习网页开发相关知识     https://www.w3schools.com 以及
 安装 Anaconda          https://www.anaconda.com/distribution/
 * 设计原型交互图          使用Free UX/UI Design Software | Design, Prototype, Share | adobe.com‎需进行原型测试 参考文档
@@ -45,12 +44,4 @@ https://www.adobe.com/products/xd.html?sdid=12B9F15W&mv=Search&ef_id=Cj0KCQiA5Y3
 ## User interaction and design用户交互和设计
 设计风格：充满爱心，简单明了，易操作。
 注：生长记录和行为记录的按钮用"吃的好不好"、"营养好不好"这样更口语的话。
-病历信息打印方式
-a.家长在家中自己打印；
-b.公司派人在医院作为志愿者协助（苏喆推荐）；
-c.在医院便民中心打印
-•	成长记录
-参考以下图
-•	行为记录
-
 
