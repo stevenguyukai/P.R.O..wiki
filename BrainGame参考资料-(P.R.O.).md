@@ -14,7 +14,7 @@
 # 工具信息
 * 学习网页开发相关知识     https://www.w3schools.com 以及
 安装 Anaconda          https://www.anaconda.com/distribution/
-安装 GithubDesktop     https://desktop.githubusercontent.com/
+安装 GithubDesktop     https://desktop.github.com
 * 设计原型交互图          使用Free UX/UI Design Software | Design, Prototype, Share | adobe.com‎需进行原型测试 参考文档
 https://www.adobe.com/products/xd.html?sdid=12B9F15W&mv=Search&ef_id=Cj0KCQiA5Y3kBRDwARIsAEwloL58rMbamHO-Y_fXX28pN_NpVGYS6VKtdxyTGTZaBQTVmcJxyDMYbsIaAtrREALw_wcB:G:s&s_kwcid=AL!3085!3!315271916545!e!!g!!user%20experience%20design%20tools
 或者其他UX工具
@@ -28,4 +28,3 @@ https://www.adobe.com/products/xd.html?sdid=12B9F15W&mv=Search&ef_id=Cj0KCQiA5Y3
 ## User interaction and design用户交互和设计
 设计风格：充满爱心，简单明了，易操作。
 注：生长记录和行为记录的按钮用"吃的好不好"、"营养好不好"这样更口语的话。
-
