@@ -10,6 +10,7 @@
 * Pygame   https://www.pygame.org/
 * Python from Scratch - Creating a Dynamic Website
 * https://www.youtube.com/watch?v=bRnm8f6Wavk
+* https://docs.microsoft.com/zh-cn/learn/
 
 # 工具信息
 * 学习网页开发相关知识     https://www.w3schools.com 以及
