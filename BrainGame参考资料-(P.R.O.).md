@@ -21,6 +21,10 @@ https://www.adobe.com/products/xd.html?sdid=12B9F15W&mv=Search&ef_id=Cj0KCQiA5Y3
 或者其他UX工具
 
 * 开发页面                IDE工具 Python相关
+> 学习适配方法  resolution
+> 可参考 https://buildfire.com/screen-size-resolution-importance/
+> https://www.cnblogs.com/whycxb/p/9755012.html
+
 * 内部测试作品            手动测试，暂无自动化测试工具
 * 完善作品 
 * 到机构测试作品
