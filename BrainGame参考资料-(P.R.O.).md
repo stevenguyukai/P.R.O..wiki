@@ -27,6 +27,7 @@ https://www.adobe.com/products/xd.html?sdid=12B9F15W&mv=Search&ef_id=Cj0KCQiA5Y3
 * 开发后台
 > 避免SQL 注入
 > 理解 后台架构及逻辑 参考 https://spring.io/
+> Java JDK版本，注意Tomcat版本与JDK的匹配关系。
 
 * 内部测试作品            手动测试，暂无自动化测试工具
 * 完善作品 
