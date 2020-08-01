@@ -25,7 +25,17 @@ https://www.adobe.com/products/xd.html?sdid=12B9F15W&mv=Search&ef_id=Cj0KCQiA5Y3
 * 完善作品 
 * 到机构测试作品
 * 反馈并完善作品
-* 发布最终版本产品      
+* 发布最终版本产品  
+> major.minor.maintenance.build
+
+> major是最大的版本编号，minor为其次，maintenance为维护版本号，某些软件可能再细分作build，为更小的版本编号。例如：1.0.0.1
+
+> major：主要版本号
+> minor：次要版本号
+> maintenance：维护版本号（仅限bug修复）
+> build：非发布版本号，内部版本号（或源控制版本号），通常自动增加
+
+可参考链接 https://www.mozilla.org/en-US/firefox/57.0/releasenotes/    
 ## User interaction and design用户交互和设计
 设计风格：充满爱心，简单明了，易操作。
 注：生长记录和行为记录的按钮用"吃的好不好"、"营养好不好"这样更口语的话。
